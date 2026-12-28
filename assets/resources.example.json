@@ -1,0 +1,18 @@
+{
+  "version": {
+    "FileVersion": "1.0.0.0",
+    "ProductVersion": "1.0.0.0",
+    "CompanyName": "Example Studio",
+    "FileDescription": "Lua resource package example",
+    "ProductName": "Lua App",
+    "OriginalFilename": "hello.exe",
+    "LegalCopyright": "Copyright (c) Example Studio"
+  },
+  "icon": "ico.ico",
+  "files": [
+    {
+      "name": "바나나.txt",
+      "path": "banana.txt"
+    }
+  ]
+}

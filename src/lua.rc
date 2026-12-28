@@ -1,0 +1,41 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+// VERSIONINFO: Korean (Korea), Unicode.
+LANGUAGE 18, 1
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+FILEFLAGS 0x1L
+#else
+FILEFLAGS 0x0L
+#endif
+FILEOS 0x00040004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", ""
+            VALUE "FileDescription", "루아 컴파일러"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "lua.exe"
+            VALUE "OriginalFilename", "lua.exe"
+            VALUE "ProductName", "lua"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0412, 1200
+    END
+END
+
+// Runtime packager payload: numeric RCDATA ID 31002.
+LANGUAGE 18, 1
+31002 RCDATA "lua.dll"
