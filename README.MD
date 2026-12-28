@@ -1143,4 +1143,4 @@ end
 | 그리기·클립보드 | `drawLine`, `drawRect`, `fillRect`, `drawEllipse`, `fillEllipse`, `drawText`, `clearCanvas`, `clipboardSet`, `clipboardGet` |
 | RCDATA 읽기 | `read`, `readBytes`, `readText`, `require`, `exists`, `size`, `list`, `count`, `modulePath`, `type`, `readFile`, `readTextFile`, `fileExists` |
 
-*이 문서는 제공된 `lua.cpp`, `gui.cpp`, `rsrc.cpp`, `lua_module_api.h`, `lua.rc`의 구현을 기준으로 작성했다.*
+*이 문서는 `lua.cpp`, `gui.cpp`, `rsrc.cpp`, `lua_module_api.h`, `lua.rc`의 구현을 기준으로 작성했다.*
