@@ -123,8 +123,6 @@ print(text)
 
 #### GUI
 
-`gui.dll`에 등록된 **182개 함수**를 `gui.cpp` 구현 기준으로 정리했습니다.
-
 **공통 입력 규칙**
 
 * `handle`: GUI 창 또는 컨트롤 생성 함수가 반환한 핸들(Lua lightuserdata).
